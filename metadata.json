@@ -1,0 +1,6 @@
+{
+  "name": "Presumptive Tax",
+  "description": "Presumptive Taxation Eligibility Checker for Tax Year 2026-27 under Section 58(2) of the Income-tax Act, 2025, as amended by the Finance Act, 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

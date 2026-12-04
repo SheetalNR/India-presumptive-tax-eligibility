@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Presumptive Tax</string>
+    <string name="tax_year_banner">Tax Year 2026–27</string>
+    <string name="headline_title">Presumptive Taxation Eligibility Checker</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_check_eligibility">Check Eligibility</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_edit_answers">Edit Answers</string>
+    <string name="btn_new_assessment">New Assessment</string>
+    <string name="disclaimer_text">“This application is based on the Income-tax Act, 2025, as amended by the Finance Act, 2026, for Tax Year 2026–27. It is intended for educational and preliminary eligibility assessment purposes only. Final applicability may depend on individual facts, tax history and subsequent amendments.”</string>
+</resources>
